@@ -1,7 +1,7 @@
 Welcome to the cse-prac6-pm wiki!
 
 Other pages:
-
+* [[Theodor Taimla]] (https://github.com/Stopa/cse-prac6-pm/wiki/Theodor-Taimla)
 * [[Karl Martin Teras]]
 * [[Aleksander Nikolajev]]
 * [[Karl Meldorf]]
