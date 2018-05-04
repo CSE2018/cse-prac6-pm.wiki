@@ -1,1 +1,1 @@
-This is my page.
+This is my page. I have selected issue [#1](/Stopa/cse-prac6-pm/issues/1) with the title "Fix CSS URL".
