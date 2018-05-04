@@ -5,4 +5,4 @@ Other pages:
 * [[Karl Martin Teras]]
 * [[Aleksander Nikolajev]]
 * [[Karl Meldorf]]
-* [[Anton Perepelenko]]
+* [Taavet Simo](https://github.com/Stopa/cse-prac6-pm/wiki/Taavet-Simo)
