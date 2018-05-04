@@ -6,4 +6,4 @@ Other pages:
 * [[Aleksander Nikolajev]]
 * [[Karl Meldorf]]
 * [Taavet Simo](https://github.com/Stopa/cse-prac6-pm/wiki/Taavet-Simo)
-* [Kristen Kotkas](https://github.com/Stopa/cse-prac6-pm/wiki/Kristen-Kotkas)
+* [[Andrei Voitenko]]
