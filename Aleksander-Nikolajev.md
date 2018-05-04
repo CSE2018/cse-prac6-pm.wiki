@@ -1,10 +1,10 @@
 Aleksander Nikolajev
 
-My issue:
+**My issue:**
 
 #16 Make title italic
 
-The solution:
+**The solution:**
 
 The solution was very complicated indeed. It required extensive knowledge of the CSS programming language, as well as an IQ over 200 in order to figure out the best course of action in order to resolve this issue.
 
@@ -12,7 +12,7 @@ The first thing that I did was used my superior OS Linux in order to run the com
 
 After changing the style, I saved the changes and made a commit to the repository.
 
-My pull request:
+**My pull request:**
 
 https://github.com/Stopa/cse-prac6-pm/pull/26
 
