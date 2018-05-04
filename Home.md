@@ -13,3 +13,4 @@ Other pages:
 * [[Rasmus Maide]]
 * [[Raul Tölp]]
 * [[Kalle Jõgeva]]
+* [[Fredi Arro]]
