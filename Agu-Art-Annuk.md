@@ -9,3 +9,7 @@ Solution to the issue:
 * Added changes to the staging area
 * Made a commit to issue-14
 
+Link to my pull request:        
+* [https://github.com/Stopa/cse-prac6-pm/pull/30](https://github.com/Stopa/cse-prac6-pm/pull/30)
+* I assigned Stopa to do it
+
