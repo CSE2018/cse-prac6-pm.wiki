@@ -18,7 +18,7 @@ https://github.com/Stopa/cse-prac6-pm/pull/26
 
 Assigned to: AndrewEst
 
-** The pull request review: **
+**The pull request review:**
 
 As an alpha male with superior knowledge of programming, it was expected that I would be picked for code review. The issue I reviewed was #6.
 
