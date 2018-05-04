@@ -1,4 +1,4 @@
-The issue I picked:
-Title: Make title bold
-Id: 14
+The issue I picked:      
+* Title: Make title bold
+* Id: 14
 
