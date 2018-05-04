@@ -1,4 +1,5 @@
 Aleksander Nikolajev
 
 My issue:
-#17 Make title italic
+
+#16 Make title italic
