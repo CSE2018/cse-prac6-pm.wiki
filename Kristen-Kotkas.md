@@ -1,1 +1,1 @@
-My page.
+I chose issue #20 "Fix course link URL".
