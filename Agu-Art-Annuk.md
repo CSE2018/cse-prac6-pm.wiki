@@ -11,5 +11,5 @@ Solution to the issue:
 
 Link to my pull request:        
 * [https://github.com/Stopa/cse-prac6-pm/pull/30](https://github.com/Stopa/cse-prac6-pm/pull/30)
-* I assigned Stopa to do it
+* I assigned Stopa as a reviewer
 
