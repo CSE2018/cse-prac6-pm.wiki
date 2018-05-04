@@ -1,1 +1,1 @@
-Andrei Voitenko
+About issue: ID - 6, title - Change text colour to white
