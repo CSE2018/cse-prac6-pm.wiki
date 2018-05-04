@@ -2,4 +2,5 @@
 
 * Praktikum nr. 6
 
-Fill in the blanks of Gaudeamus #22.
+## Issue
+[#22](https://github.com/Stopa/cse-prac6-pm/issues/22) with the title "Fill in the blanks of Gaudeamus".
