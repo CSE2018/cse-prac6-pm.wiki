@@ -1,1 +1,1 @@
-Jaak
+I fixed issue 19 https://github.com/Stopa/cse-prac6-pm/issues/19
