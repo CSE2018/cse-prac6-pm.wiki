@@ -1,0 +1,1 @@
+* I chose issue #13 Add border to logo
