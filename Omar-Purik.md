@@ -1,0 +1,1 @@
+I picked the issue #9 - Color translations are wrong
