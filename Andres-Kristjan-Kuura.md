@@ -1,1 +1,2 @@
 Issue #10, "Add cardinal directions translations"
+I was required to change 4 lines in the translations.txt, the file also contained four other lines with translations. I changed the lines using Notepad++.
