@@ -1,1 +1,1 @@
-Created wiki
+My issue: Add some information about the repository history. #24
