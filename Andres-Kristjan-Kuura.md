@@ -1,1 +1,1 @@
-placeholder
+Issue #10, "Add cardinal directions translations"
