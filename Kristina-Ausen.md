@@ -1,6 +1,6 @@
 
 I picked  the issue #4.
-Title "As a <visitor>, I want <serif font-faces> for <better readability on comuter screens>".
+Title "As a visitor, I want serif font-faces for better readability on comuter screens".
 
 I changed the file style.css, line 3, serif to sans-serif and pushed my branch to the repository. 
 
