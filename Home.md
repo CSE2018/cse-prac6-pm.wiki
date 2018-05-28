@@ -20,3 +20,4 @@ Other pages:
 * [[Omar Purik]]
 * [[Andres Kristjan Kuura]]
 * [[Ako Tõnissoo]]
+* [[Kristina Ausen]]
